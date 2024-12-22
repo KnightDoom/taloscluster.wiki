@@ -1,4 +1,4 @@
-GPU PASSTHROUGH STEPS
+# GPU PASSTHROUGH STEPS
 Reference: https://www.talos.dev/v1.9/talos-guides/configuration/nvidia-gpu-proprietary/
 Reference: https://www.talos.dev/v1.9/talos-guides/configuration/nvidia-fabricmanager/
 
@@ -96,11 +96,15 @@ NOTE: i am using 12.1.0... 12.5.0 did not work for my driver version due to old 
 
 
 
-Side note:
-Plex:
+# Side note:
+## Plex:
+
+
 make sure pod spec has 
 
 `runtimeClassName: nvidia`
+
+
 and env variables:
 
 `env:`
