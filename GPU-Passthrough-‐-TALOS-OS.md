@@ -1,5 +1,9 @@
 # GPU PASSTHROUGH STEPS
+
+
 Reference: https://www.talos.dev/v1.9/talos-guides/configuration/nvidia-gpu-proprietary/
+
+
 Reference: https://www.talos.dev/v1.9/talos-guides/configuration/nvidia-fabricmanager/
 
 Note: Wiki was written on 12/21/2024 with drivers below on TALOS 1.9.0
@@ -11,11 +15,10 @@ My Extensions
 192.168.86.26   runtime     ExtensionStatus   6             1         nonfree-kmod-nvidia-production        550.90.07-v1.8.4
 192.168.86.26   runtime     ExtensionStatus   7             1         nvidia-container-toolkit-production   550.90.07-v1.16.1
 ```
-
+NOTE: depending on your card you may need nvidia-fabricmanager
 1. Utilize System extensions:
 ```
 nvidia-container-toolkit-production
-nvidia-fabricmanager-production
 nonfree-kmod-nvidia-production
 
 ```
