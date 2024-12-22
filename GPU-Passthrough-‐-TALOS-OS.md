@@ -99,7 +99,9 @@ NOTE: i am using 12.1.0... 12.5.0 did not work for my driver version due to old 
 Side note:
 Plex:
 make sure pod spec has 
+
 `runtimeClassName: nvidia`
+and env variables:
 
 `env:`
 
