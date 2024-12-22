@@ -99,9 +99,9 @@ NOTE: i am using 12.1.0... 12.5.0 did not work for my driver version due to old 
 Side note:
 Plex:
 make sure pod spec has 
-runtimeClassName: nvidia
-env:
- NVIDIA_VISIBLE_DEVICES: all
- NVIDIA_DRIVER_CAPABILITIES: compute,video,utility
+`runtimeClassName: nvidia`
+`env:`
+` NVIDIA_VISIBLE_DEVICES: all`
+ `NVIDIA_DRIVER_CAPABILITIES: compute,video,utility`
 
 
