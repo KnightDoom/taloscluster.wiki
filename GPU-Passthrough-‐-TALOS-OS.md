@@ -100,8 +100,13 @@ Side note:
 Plex:
 make sure pod spec has 
 `runtimeClassName: nvidia`
+
 `env:`
+
+
 ` NVIDIA_VISIBLE_DEVICES: all`
+
+
  `NVIDIA_DRIVER_CAPABILITIES: compute,video,utility`
 
 
