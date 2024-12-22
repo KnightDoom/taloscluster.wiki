@@ -1,6 +1,6 @@
 Reference: https://github.com/onedr0p/cluster-template/discussions/838
 
-# create a file called latest-template.sha for the latest branch point
+# create a file called latest-template.sha for the latest merged branch point (or point where template was used)
 
 
 Add the template as remote (only required once)
