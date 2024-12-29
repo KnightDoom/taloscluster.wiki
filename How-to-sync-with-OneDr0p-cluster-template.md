@@ -27,7 +27,9 @@ git status
 git commit
 git push
 ```
-
+```
+git cherry-pick --continue
+```
 Finally, update the latest template to latest rev
 ```
 git ls-remote template HEAD | awk '{ print $1}' > latest-template.sha
