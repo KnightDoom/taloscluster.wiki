@@ -20,4 +20,7 @@ Run a busybox with curl
 ```
 kubectl run busybox-curl --image=byrnedo/alpine-curl --restart=Never --command -- sleep 3600
 ```
-
+Trigger a CronJob manually (such as backups)
+```
+ kubectl create job full-bak --from=cronjob/postgres-repo1-full -n database
+```
