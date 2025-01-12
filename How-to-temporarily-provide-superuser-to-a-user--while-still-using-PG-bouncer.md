@@ -43,11 +43,11 @@ alter role <db-user> with nosuperuser;
 psql
 \c <db-name>;
 \ef 
-# recommend copy pasting the current function here
-#add the line the following lines
+\#recommend copy pasting the current function here
+\ #add the line the following lines
 	NOT pg_authid.rolsuper AND
         NOT pg_authid.rolreplication AND
-#save and exit (wq)
+\#save and exit (wq)
 
 \g  # to create function
 \q
