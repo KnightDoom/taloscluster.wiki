@@ -20,23 +20,23 @@ psql
 \g  # to create function
 \q
 
-
+```
 2. then provide SU access to the required user (use PGAdmin instead tbh)
-
+```
 psql
 \du+ #to check the users and roles 
 alter role <db-user> with superuser;
 \q
-
+```
 3. Restore /Manipulate DB as required
 
 4. remove Su access (use PG admin here)
-
+```
 psql
 \du+ #to check the users and roles 
 alter role <db-user> with nosuperuser;
 \q
-
+```
 5. 
 
 ```
@@ -51,5 +51,5 @@ psql
 
 \g  # to create function
 \q
-
+```
 
