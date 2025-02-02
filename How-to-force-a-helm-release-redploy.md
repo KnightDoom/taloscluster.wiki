@@ -7,6 +7,8 @@ output:
 ► suspending helmreleases my-helmrelease in myhelmrelease-ns namespace
 ✔ helmreleases suspended
 ```
+
+Resume HR
 ```
 flux resume hr my-helmrelease -n myhelmrelease-ns
 ```
