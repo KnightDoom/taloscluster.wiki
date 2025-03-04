@@ -1,0 +1,1 @@
+mkdir -p aac && for j in *.ogg; do      ffmpeg -i "$j" -c:v copy -c:a aac -b:a 160k -map_metadata 0:s:a:0 -strict -2 "aac/${j%.ogg}.m4a"; done
