@@ -1,4 +1,4 @@
-0) System configuration: Intel Core i5 12400 (Alder Lake), Radeon 6400 low profile (RDNA2), 32GB DDR4, MSI PRO B760M D4.
+`+0) System configuration: Intel Core i5 12400 (Alder Lake), Radeon 6400 low profile (RDNA2), 32GB DDR4, MSI PRO B760M D4.
 System has been configured with 2 VM with 2 GPU passtrough at the same time, fully working: Win11+radeon6400, Lubuntu23.10+UHD730 (iGPU)
 
 1) For none of the both videocard is needed to extract the bios ( romfile ) (UHD730 e Radeon 6400)
@@ -79,3 +79,4 @@ all credits go to: https://forum.proxmox.com/threads/notes-to-make-double-gpu-pa
 [lspci_output.txt](https://github.com/user-attachments/files/29990141/lspci_output.txt)
 [proxmox_vm_cfg_win11.txt](https://github.com/user-attachments/files/29990142/proxmox_vm_cfg_win11.txt)
 [proxmox_vm_cfg_linux.txt](https://github.com/user-attachments/files/29990143/proxmox_vm_cfg_linux.txt)
++`
